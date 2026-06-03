@@ -18,19 +18,3 @@ Este projeto foi desenvolvido para a disciplina de Inteligência Artificial com 
 - hmmlearn
 - FilterPy
 
-## Estrutura do Projeto
-
-```text
-Redes_Bayesianas/
-HMM/
-Kalman/
-RelatorioTratandoIncerteza.pdf
-```
-
-## Objetivo
-
-Aplicar modelos probabilísticos para realizar inferências e estimativas em cenários com informações incompletas ou sujeitas a ruídos, analisando seus resultados, vantagens e limitações.
-
-## Autor
-
-Trabalho acadêmico desenvolvido para fins educacionais.
