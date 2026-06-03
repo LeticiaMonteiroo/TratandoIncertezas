@@ -1,0 +1,10 @@
+Tempo | Observação | Estado
+--------------------------------
+  1   |   Rápida   | Boa
+  2   |   Rápida   | Boa
+  3   |   Média    | Instável
+  4   |   Média    | Instável
+  5   |   Lenta    | Ruim
+  6   |   Lenta    | Ruim
+  7   |   Média    | Instável
+  8   |   Rápida   | Instável
